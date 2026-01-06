@@ -4,6 +4,7 @@ const db = require('./db');
 require('dotenv').config();
 
 const app = express();
+// Default port is 5000 if not specified in .env
 const PORT = process.env.PORT || 5000;
 
 app.use(cors());
