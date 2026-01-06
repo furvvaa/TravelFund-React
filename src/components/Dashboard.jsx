@@ -251,7 +251,7 @@ const Dashboard = () => {
                                         <input
                                             type="text"
                                             className="form-control form-control-sm"
-                                            placeholder="Dubai Squad Getaway"
+                                            placeholder="Dubai Vacation"
                                             required
                                             value={newTripName}
                                             onChange={(e) => setNewTripName(e.target.value)}
