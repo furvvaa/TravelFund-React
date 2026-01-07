@@ -1,3 +1,4 @@
+// DB Health Check
 const http = require('http');
 
 function makeRequest(options, data) {
